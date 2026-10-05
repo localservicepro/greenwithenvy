@@ -25,7 +25,7 @@ root from any static host (GitHub Pages, Netlify, Cloudflare Pages, etc.).
 ## SEO / AEO / GEO
 
 - Unique title, meta description and canonical URL per page (canonical base:
-  `https://greenwithenvylawns.au`)
+  `https://www.greenwithenvylawns.com.au`)
 - JSON-LD structured data: `LocalBusiness` (all pages), `FAQPage` (per page),
   `Service` + `BreadcrumbList` (suburb pages), `WebSite` (home)
 - Open Graph + Twitter Card tags, `geo.region` / `geo.placename` metadata
